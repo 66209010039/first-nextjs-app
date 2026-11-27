@@ -27,7 +27,7 @@ export default function Home() {
           <ApiStatus />
         </div>
 
-        <h1 className="bg-clip-text">สวัสดี! ฉันชื่อ เชษฐา เสริมแก้ว</h1>
+       <h1 className="text-4xl font-bold text-brand">สวัสดี! ฉันชื่อ เชษฐา เสริมแก้ว</h1>
 
         <Typewriter />
 
