@@ -31,7 +31,7 @@ export default function Navbar() {
         >
           <span className="inline-block h-2.5 w-2.5 rounded-full bg-brand shadow-[0_0_12px_#06b6d4]" />
           <span>
-            Chetsada<span className="text-brand">.dev</span>
+            SN<span className="text-brand">.dev</span>
           </span>
         </Link>
 

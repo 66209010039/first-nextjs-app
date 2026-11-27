@@ -35,8 +35,8 @@ export default function Home() {
               ONLINE • NEXT.JS + DOCKER READY
             </div>
 
-            <h1 className="mb-4 text-4xl font-bold leading-tight text-white md:text-5xl">
-              เชษฐา เสริมแก้ว
+           <h1 className="mb-4 text-4xl font-bold leading-tight text-white md:text-5xl">
+              SN
               <br />
               <span className="bg-linear-to-r from-cyan-400 via-sky-400 to-indigo-400 bg-clip-text text-transparent">
                 Hi-Tech Web Builder
