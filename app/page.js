@@ -1,4 +1,5 @@
 import Link from "next/link";
+import CommandDeck from "./components/CommandDeck";
 
 const features = [
   {
@@ -130,6 +131,8 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <CommandDeck />
     </>
   );
 }
