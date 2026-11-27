@@ -1,13 +1,14 @@
 import { Noto_Sans_Thai } from "next/font/google";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import BackToTop from "./components/BackToTop";
 import "./globals.css";
 
 const notoSansThai = Noto_Sans_Thai({ subsets: ["thai", "latin"] });
 
 export const metadata = {
-  title: "เชษฐา เสริมแก้ว | Next.js & Docker Hi-Tech Portfolio",
-  description: "พอร์ตโฟลิโอสายพัฒนาเว็บยุคใหม่ด้วย Next.js, Docker, Git และ Tailwind CSS",
+  title: "SN.dev | เชษฐา เสริมแก้ว Hi-Tech Portfolio",
+  description: "พอร์ตโฟลิโอ SN พัฒนาเว็บยุคใหม่ด้วย Next.js, Docker, Git และ Tailwind CSS",
 };
 
 export default function RootLayout({ children }) {
@@ -19,6 +20,7 @@ export default function RootLayout({ children }) {
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
+        <BackToTop />
       </body>
     </html>
   );
