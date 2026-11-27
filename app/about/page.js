@@ -1,24 +1,59 @@
 import Link from "next/link";
 
-export default function About() {
-  return (
-    <main className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-white flex items-center justify-center p-6">
-      <div className="max-w-xl w-full bg-slate-800/75 backdrop-blur-md border border-slate-700/80 rounded-2xl p-8 shadow-2xl">
-        <h1 className="text-2xl sm:text-3xl font-bold mb-4 bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">
-          ยินดีต้อนรับสู่เว็บไซต์ ของเน็กกี้ (Hello I am Nakeky)
-        </h1>
+export const metadata = {
+  title: "เกี่ยวกับฉัน | เชษฐา เสริมแก้ว",
+  description: "แนะนำตัว สายการเรียน และแนวทางการพัฒนาเว็บของเชษฐา เสริมแก้ว",
+};
 
-        <p className="text-slate-300 text-lg mb-8">
-          นักศึกษาระดับ ปวส. สาขาเทคโนโลยีสารสนเทศ
+const highlights = [
+  { label: "ระดับการศึกษา", value: "ปวส. สาขาเทคโนโลยีสารสนเทศ" },
+  { label: "สายงานที่สนใจ", value: "Front-End & Full-Stack Web" },
+  { label: "เครื่องมือหลัก", value: "Next.js, Tailwind CSS, Docker, Git" },
+];
+
+export default function AboutPage() {
+  return (
+    <section className="mx-auto max-w-5xl px-4 py-14">
+      <div className="rounded-3xl border border-cyan-500/20 bg-panel/90 p-8 shadow-2xl md:p-10">
+        <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-brand">
+          ABOUT PROFILE
+        </p>
+        <h1 className="mb-4 text-3xl font-bold text-white md:text-4xl">
+          ยินดีต้อนรับสู่เว็บไซต์ของเชษฐา (Nakeky)
+        </h1>
+        <p className="mb-8 max-w-3xl leading-relaxed text-slate-300">
+          สวัสดีครับ ผมเชษฐา เสริมแก้ว นักศึกษาระดับ ปวส. สาขาเทคโนโลยีสารสนเทศ
+          กำลังฝึกฝนการสร้างเว็บแอปพลิเคชันด้วย Next.js จัดสไตล์ด้วย Tailwind CSS
+          และรันบน Docker Container ให้ทำงานได้ลื่นไหลทุกหน้าจอ
         </p>
 
-        <Link
-          href="/"
-          className="inline-flex items-center gap-2 px-4 py-2 bg-slate-700/70 hover:bg-slate-700 text-cyan-300 rounded-lg font-medium transition"
-        >
-          ← กลับหน้าแรก
-        </Link>
+        <div className="mb-8 grid gap-4 md:grid-cols-3">
+          {highlights.map((item) => (
+            <article
+              key={item.label}
+              className="rounded-2xl border border-slate-800 bg-slate-950/70 p-5"
+            >
+              <h2 className="mb-1 text-xs font-medium text-cyan-400">{item.label}</h2>
+              <p className="text-base font-semibold text-white">{item.value}</p>
+            </article>
+          ))}
+        </div>
+
+        <div className="flex flex-wrap gap-3">
+          <Link
+            href="/"
+            className="rounded-xl bg-brand px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-brand-dark hover:text-white"
+          >
+            ← กลับหน้าแรก
+          </Link>
+          <Link
+            href="/contact"
+            className="rounded-xl border border-slate-700 px-5 py-2.5 text-sm font-semibold text-slate-200 transition hover:border-cyan-400/50 hover:text-cyan-300"
+          >
+            ติดต่อฉัน
+          </Link>
+        </div>
       </div>
-    </main>
+    </section>
   );
 }
